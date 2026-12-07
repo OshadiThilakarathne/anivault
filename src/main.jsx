@@ -6,6 +6,12 @@ import { AuthProvider } from "./context/AuthContext";
 import App from "./App.jsx";
 import "./index.css";
 
+// Apply saved theme immediately so login/register pages are styled too
+document.body.setAttribute(
+  "data-theme",
+  localStorage.getItem("anivault_theme") || "dark"
+);
+
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <BrowserRouter>
