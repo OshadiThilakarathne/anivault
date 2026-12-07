@@ -1,0 +1,228 @@
+.stats-page {
+    padding: 2rem;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.stats-page__header {
+    margin-bottom: 2rem;
+}
+
+.stats-page__title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--color-text);
+    letter-spacing: -0.02em;
+}
+
+.stats-page__subtitle {
+    color: var(--color-text-muted);
+    font-size: 0.92rem;
+    margin-top: 0.3rem;
+}
+
+/* ── Summary cards ── */
+.stats-page__summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+}
+
+.summary-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
+    padding: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.summary-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.summary-card__icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.summary-card__value {
+    font-size: 1.9rem;
+    font-weight: 800;
+    color: var(--color-text);
+    line-height: 1;
+}
+
+.summary-card__label {
+    font-size: 0.78rem;
+    color: var(--color-text-muted);
+    font-weight: 500;
+}
+
+/* ── Status breakdown ── */
+.stats-card--full {
+    grid-column: 1 / -1;
+    margin-bottom: 1.25rem;
+}
+
+.stats-status {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    margin-top: 0.5rem;
+}
+
+.stats-status__row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.stats-status__label {
+    font-size: 0.84rem;
+    color: var(--color-text-muted);
+    width: 110px;
+    flex-shrink: 0;
+}
+
+.stats-status__bar-track {
+    flex: 1;
+    height: 10px;
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.stats-status__bar-fill {
+    height: 100%;
+    border-radius: 999px;
+}
+
+.stats-status__value {
+    font-size: 0.84rem;
+    font-weight: 700;
+    width: 32px;
+    text-align: right;
+    flex-shrink: 0;
+}
+
+.stats-status__row--clickable {
+    cursor: pointer;
+    border-radius: 8px;
+    padding: 0.4rem 0.5rem;
+    margin: 0 -0.5rem;
+    transition: background 0.15s ease;
+}
+
+.stats-status__row--clickable:hover {
+    background: rgba(255, 255, 255, 0.04);
+}
+
+/* ── Grid ── */
+.stats-page__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.25rem;
+}
+
+/* ── Stat Card ── */
+.stats-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
+    padding: 1.5rem;
+}
+
+.stats-card__title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin-bottom: 1.25rem;
+}
+
+/* ── Legend ── */
+.stats-card__legend {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.stats-card__legend-item {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.82rem;
+}
+
+.stats-card__legend-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.stats-card__legend-label {
+    color: var(--color-text-muted);
+    flex: 1;
+}
+
+.stats-card__legend-value {
+    color: var(--color-text);
+    font-weight: 600;
+}
+
+/* ── Empty State ── */
+.stats-page__empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+.stats-page__empty-icon {
+    font-size: 3rem;
+    opacity: 0.25;
+}
+
+.stats-page__empty-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.stats-page__empty-sub {
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+}
+
+.stats-page__empty-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+    padding: 0.65rem 1.25rem;
+    background: var(--color-accent-mint);
+    color: var(--color-bg);
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.stats-page__empty-btn:hover {
+    opacity: 0.85;
+}

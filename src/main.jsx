@@ -1,11 +1,11 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import './index.css'
-import App from './App.jsx'
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import { BrowserRouter } from "react-router-dom";
+import { AnimeProvider } from "./context/AnimeContext";
+import { AuthProvider } from "./context/AuthContext";
+import App from "./App.jsx";
+import "./index.css";
 
-<<<<<<< Updated upstream
-createRoot(document.getElementById('root')).render(
-=======
 // Apply saved theme immediately so login/register pages are styled too
 document.body.setAttribute(
   "data-theme",
@@ -13,8 +13,13 @@ document.body.setAttribute(
 );
 
 createRoot(document.getElementById("root")).render(
->>>>>>> Stashed changes
   <StrictMode>
-    <App />
-  </StrictMode>,
-)
+    <BrowserRouter>
+      <AuthProvider>
+        <AnimeProvider>
+          <App />
+        </AnimeProvider>
+      </AuthProvider>
+    </BrowserRouter>
+  </StrictMode>
+);

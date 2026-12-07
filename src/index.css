@@ -4,16 +4,6 @@
   box-sizing: border-box;
 }
 
-<<<<<<< Updated upstream
-body {
-  background-color: #090b12;
-  background-image:
-    radial-gradient(ellipse at 15% 50%, rgba(100, 222, 180, 0.04) 0%, transparent 60%),
-    radial-gradient(ellipse at 85% 20%, rgba(167, 139, 250, 0.04) 0%, transparent 55%);
-  color: #ffffff;
-  font-family: 'Segoe UI', sans-serif;
-  min-height: 100vh;
-=======
 :root {
   --color-bg: #08090f;
   --color-surface: #0f1218;
@@ -3426,5 +3416,4 @@ body[data-theme="midnight-tokyo"] .topnav__theme-btn {
 body[data-theme="midnight-tokyo"] .topnav__theme-btn:hover {
   border-color: #40d0c8 !important;
   color: #40d0c8 !important;
->>>>>>> Stashed changes
 }
